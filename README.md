@@ -7,12 +7,7 @@
 ---
 
 ## 🎥 Architecture Walkthrough & Demo Video
-
-Click the thumbnail below to watch the full system architecture walkthrough and live demo on YouTube:
-
-[▶️ Click Here to Watch the LocAI Architecture Walkthrough & Demo Video](https://www.youtube.com/watch?v=3cGDFCfTTVM)
-
-<img width="1892" height="913" alt="Ekran görüntüsü 2026-12-25 125414" src="https://github.com/user-attachments/assets/95c762f9-7854-44b7-b7c1-d94b66e348a9" />
+" />
 
 ---
 
